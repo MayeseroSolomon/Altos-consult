@@ -104,6 +104,24 @@ body::-webkit-scrollbar {
     color: white;
     font-size: 28px;
 }
+/* Login Button */
+.login-btn{
+    background:#ffd700;
+    color:#0b2d5c !important;
+    padding:10px 18px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+    display:inline-block;
+    margin-left:10px;
+    text-decoration:none;
+}
+
+.login-btn:hover{
+    background:#0b2d5c;
+    color:#ffd700 !important;
+    transform:translateY(-2px);
+}
 
 /* ==========================================================================
    3. DROPDOWN SUBMENU STYLES
